@@ -1,0 +1,5 @@
+{% load device_detector %}
+
+{% if request|is_mobile or request|is_desktop or request|is_tablet or request|is_bot or request|is_television %}
+    Just making sure all the filters can be used without errors
+{% endif %}

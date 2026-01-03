@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-device-detector"
+dynamic = ["version"]
+
+description = "A Django package that uses device-detector to read user-agent strings and identify the browser, OS, device type (desktop, tablet, mobile, TV, car, console, etc.), plus the device's brand and model."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT License"}
+classifiers = [
+    "Framework :: Django",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "device-detector>=5.0",
+    "Django>=3.2",
+]
+authors = [
+  {name = "Kola-Ilugbo Ayomikun", email = "amiks262@gmail.com"}
+]
+
+[project.urls]
+"Homepage" = "https://github.com/A-MIKs/django-device-detector"

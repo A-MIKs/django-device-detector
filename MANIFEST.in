@@ -1,0 +1,5 @@
+include LICENSE.txt
+include README.md
+include HISTORY.md
+recursive-include django_device_detector *.py
+include django_device_detector/py.typed
